@@ -10,6 +10,8 @@ verified end to end, so treat the first run as a test.
 |---|---|
 | `setup.sh` | Creates a virtual environment (`lora-env`) and installs torch, transformers, datasets, peft, accelerate |
 | `train_lora_e2e.py` | Loads E2E, adds LoRA to GPT-2 Medium, trains, generates with beam search, writes outputs |
+| `scores_e2e.py` | It takes the sentences your GPT-2 script generated (predictions.txt) and compares them with the reference sentences (references.txt). It prints BLEU, NIST, METEOR, ROUGE-L and CIDEr next to the paper's LoRA numbers  |
+| `results.zip` | My experimental results in zip format |
 
 ## 1. Set up (once)
 
