@@ -1,0 +1,52 @@
+[
+  {
+    "task": "MRPC",
+    "mode": "LoRA (r=1)",
+    "params": 36864,
+    "score": 86.76,
+    "paper_score": 89.7,
+    "vram_gb": 1.68,
+    "time_min": 3.14,
+    "config": "W_q+W_v (r=1)"
+  },
+  {
+    "task": "MRPC",
+    "mode": "LoRA (r=2)",
+    "params": 73728,
+    "score": 88.24,
+    "paper_score": 89.7,
+    "vram_gb": 1.68,
+    "time_min": 3.14,
+    "config": "W_q+W_v (r=2)"
+  },
+  {
+    "task": "MRPC",
+    "mode": "LoRA (r=4)",
+    "params": 147456,
+    "score": 88.97,
+    "paper_score": 89.7,
+    "vram_gb": 1.68,
+    "time_min": 3.13,
+    "config": "W_q+W_v (r=4)"
+  },
+  {
+    "task": "MRPC",
+    "mode": "LoRA (r=8)",
+    "params": 294912,
+    "score": 88.24,
+    "paper_score": 89.7,
+    "vram_gb": 1.68,
+    "time_min": 3.12,
+    "config": "W_q+W_v (r=8)"
+  },
+  {
+    "task": "MRPC",
+    "mode": "LoRA (r=8)",
+    "params": 147456,
+    "score": 85.29,
+    "paper_score": 89.7,
+    "vram_gb": 1.59,
+    "time_min": 2.93,
+    "config": "W_q only (r=8)"
+  }
+]

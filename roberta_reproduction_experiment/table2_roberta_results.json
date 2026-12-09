@@ -1,0 +1,56 @@
+[
+  {
+    "task": "MRPC",
+    "mode": "Full FT",
+    "params": 124647170,
+    "score": 88.73,
+    "paper_score": 90.2,
+    "vram_gb": 2.9,
+    "time_min": 1.27
+  },
+  {
+    "task": "MRPC",
+    "mode": "LoRA (r=8)",
+    "params": 294912,
+    "score": 88.48,
+    "paper_score": 89.7,
+    "vram_gb": 1.67,
+    "time_min": 3.05
+  },
+  {
+    "task": "COLA",
+    "mode": "Full FT",
+    "params": 124647170,
+    "score": 58.3,
+    "paper_score": 63.6,
+    "vram_gb": 2.2,
+    "time_min": 1.65
+  },
+  {
+    "task": "COLA",
+    "mode": "LoRA (r=8)",
+    "params": 294912,
+    "score": 61.07,
+    "paper_score": 63.4,
+    "vram_gb": 1.41,
+    "time_min": 3.67
+  },
+  {
+    "task": "SST2",
+    "mode": "Full FT",
+    "params": 124647170,
+    "score": 94.61,
+    "paper_score": 94.8,
+    "vram_gb": 2.44,
+    "time_min": 9.03
+  },
+  {
+    "task": "SST2",
+    "mode": "LoRA (r=8)",
+    "params": 294912,
+    "score": 93.58,
+    "paper_score": 95.1,
+    "vram_gb": 1.42,
+    "time_min": 10.41
+  }
+]
